@@ -21,7 +21,7 @@ La consola simula el brazo en tu ordenador y muestra imágenes de la cámara vir
 Si tienes [uv](https://docs.astral.sh/uv/) y Ubuntu, ejecuta estos comandos. Para instalar con venv y pip consulta [Reproducir](#reproducir).
 
 ```bash
-git clone https://github.com/david2526IA/g14-so101-pick-place-mujoco.git
+git clone https://github.com/Bravo-Robots/g14-so101-pick-place-mujoco.git
 cd g14-so101-pick-place-mujoco
 sudo apt-get update
 sudo apt-get install -y libosmesa6
@@ -36,7 +36,7 @@ Abre [la consola G14](http://127.0.0.1:8744/) con la terminal en marcha. Para te
 2. Conserva la pieza y el escenario. Cambia a **Política aprendida** y repite. La política revisa la posición dos veces. Compara el resultado en el historial y pulsa **Descargar registro** para guardar el JSON del último intento.
 3. Prueba **Piezas gemelas**. Si hay dos objetivos posibles, el sistema se abstiene. Con **Pérdida de cámara** y **Dos revisiones clásicas** se retira durante la aproximación.
 
-La tabla inferior resume el banco de referencia. El historial corresponde a tus ejecuciones locales. Para estudiar las diferencias y calcular el número de ensayos, abre [E1](https://github.com/david2526IA/e1-evaluacion-robotica) en otra terminal. Cada aplicación funciona por separado.
+La tabla inferior resume el banco de referencia. El historial corresponde a tus ejecuciones locales. Para estudiar las diferencias y calcular el número de ensayos, abre [E1](https://github.com/Bravo-Robots/e1-evaluacion-robotica) en otra terminal. Cada aplicación funciona por separado.
 
 ## Resultados
 
